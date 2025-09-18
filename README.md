@@ -1,2 +1,2 @@
 # rag-chatbot-demo
-little rag chatbot project for experimentation
+rag chatbot project for experimentation
